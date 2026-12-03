@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+.env*
+*.pt
+*.pth
+*.h5
+*.npz
+outputs/
+data/
