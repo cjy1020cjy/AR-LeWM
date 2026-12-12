@@ -1,0 +1,5 @@
+﻿environment,source_hdf_filename,stored_rows,episodes,action_dimension,pixel_height,pixel_width,split_train_episodes,split_validation_episodes,split_test_episodes,cached_train_chunks,cached_validation_chunks,cached_train_unique_episodes,cached_validation_unique_episodes,train_validation_episode_overlap,minimum_episode_rows,maximum_episode_rows,dataset_current_stat_matches_accepted,new_full_HDF_SHA_performed
+tworoom,tworoom.h5,920809,10000,2,224,224,8000,1000,1000,8192,1024,5090,649,0,31,101,True,False
+reacher,reacher_random.h5,2010000,10000,2,224,224,8000,1000,1000,8192,1024,5090,649,0,201,201,True,False
+pusht,pusht_expert_train.h5,2336736,18685,2,224,224,14948,1868,1869,8192,1024,8192,1024,0,49,246,True,False
+cube,cube_single_expert.h5,2010000,10000,5,224,224,8000,1000,1000,8192,1024,5090,649,0,201,201,True,False

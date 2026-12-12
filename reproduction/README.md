@@ -2,9 +2,9 @@
 
 With Python 3.10+ and NumPy 1.26.4 installed, run from the repository root:
 
-    python reproduction/matched_success.py --input matched-task-success.csv --output reproduced-success
+    python reproduction/matched_success.py --input results/matched-task-success.csv --output reproduced-success
 
-Supply a CSV with columns environment, method, budget, task, successes_of3.
+The repository includes a CSV with columns environment, method, budget, task, successes_of3.
 The input contains recorded success counts for 300 tasks per environment,
 four methods and two planning budgets. Each count summarizes three nested
 runs. Task indices provide pairing across methods and budgets. In the files,
